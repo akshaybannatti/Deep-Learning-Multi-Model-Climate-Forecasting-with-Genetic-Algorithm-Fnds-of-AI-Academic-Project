@@ -9,7 +9,7 @@ This project applies a Genetic Algorithm (GA) to jointly select and tune forecas
 - **Atmospheric CO2 concentration** (NOAA Mauna Loa)
 - **Mean sea level change** (CSIRO/NOAA global + Indian Ocean sub-regions)
 
-Each GA chromosome encodes a complete modelling pipeline (model type + hyperparameters).
+Each Genetic Algorithms chromosome encodes a complete modelling pipeline (model type + hyperparameters).
 The GA evolves optimal configurations through tournament selection, type-aware crossover, and parametric/structural mutation.
 ---
 ## Project Structure
