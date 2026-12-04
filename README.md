@@ -1,4 +1,4 @@
-# Multi-Model Climate Forecasting with Genetic Algorithm-Based Model Selection and Hyperparameter Optimization
+# Multi-Model Climate Forecasting with Genetic Algorithm-Based Model Selection & Hyperparameter Optimization
 
 **CS5100 - Foundations of Artificial Intelligence**
 Akshay Ashok Bannatti
